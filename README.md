@@ -243,8 +243,3 @@ node load-tests/ride-dispatch.js
 - Surge pricing based on demand density
 - Ride timeout and reassignment if a driver does not accept
 - Horizontal scaling with Redis Cluster
-
-## Author
-
-**Saharsh Khalokar**
-[GitHub](https://github.com/sde-saharsh) | [LinkedIn](https://www.linkedin.com/in/saharsh-khalokar-a9a8a731a)
