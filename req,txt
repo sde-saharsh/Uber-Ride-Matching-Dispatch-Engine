@@ -1,0 +1,40 @@
+Module 1: Driver Management
+- Driver registration and login.
+- Online/offline status.
+- Driver availability management.
+- GPS location updates.
+- Driver heartbeat to detect inactive drivers.
+
+Module 2: Rider & Ride Management
+- Rider registration.
+- Pickup and destination coordinates.
+- Ride creation and cancellation.
+- Ride lifecycle management.
+- Ride history.
+
+Module 3: Geospatial Matching Engine
+- Redis GEO driver indexing.
+- Radius-based driver discovery.
+- Distance-based ranking.
+- Availability filtering.
+- Dynamic search radius expansion.
+
+Module 4: Dispatch & Concurrency
+- Atomic driver allocation.
+- Duplicate assignment prevention.
+- Driver acceptance/rejection.
+- Offer expiration and retries.
+- Cancellation and driver release.
+
+Module 5: Real-time Tracking
+- Socket.IO communication.
+- Live driver location.
+- Ride status notifications.
+- Rider-driver communication events.
+
+Module 6: Simulation & Benchmarking
+- Generate 10,000 drivers.
+- Simulate driver movement.
+- Generate concurrent ride requests.
+- Measure matching latency.
+- Test race conditions and duplicate allocations.
